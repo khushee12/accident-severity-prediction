@@ -7,7 +7,7 @@ The project intends to predict the accident severity for given road, weather, cl
 ## Environment setup:
 
 1. Clone the github and goto the root folder
-> $git clone https://github.com/IndiraBobburi/accident-severity-prediction
+> $git clone https://github.com/khushee12/accident-severity-prediction.git
 
 2. Create a virtual environment with python3
 > $virtualenv -p /usr/local/bin/python3 dependencies
